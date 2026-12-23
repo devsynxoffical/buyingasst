@@ -1,0 +1,568 @@
+[
+ {
+  "url": "https://buyingasst.com/guides/",
+  "words": 61,
+  "title": "Guides - Buying Assistant",
+  "tl": 25,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/3-day-trip-packing-list/",
+  "words": 760,
+  "title": "Packing List for 3 Day Trip: Fit It All in One Weekender",
+  "tl": 56,
+  "desc": "Packing list for a 3 day trip: clothes, shoes, toiletries and tech that fit in one weekender bag, plus the bag size you need.",
+  "imgs": 1,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Organization",
+   "Person",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 1,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/16-inch-laptop-tote/",
+  "words": 791,
+  "title": "16 Inch Laptop Tote: What Size Tote Fits a 16-Inch Laptop?",
+  "tl": 58,
+  "desc": "16 inch laptop tote guide: the pocket size you need, 3 numbers to check, and the bags brands say fit a 16 inch laptop for work.",
+  "imgs": 1,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Organization",
+   "Person",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 1,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/delta-personal-item-size/",
+  "words": 708,
+  "title": "Personal Item Size Delta: Rules and Bags That Fit (2026)",
+  "tl": 56,
+  "desc": "Personal item size on Delta: Delta gives no exact limit. Here is what its rules say, the carry-on size, and bags that fit.",
+  "imgs": 1,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "Article",
+   "BreadcrumbList",
+   "Organization",
+   "Person",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/",
+  "words": 742,
+  "title": "Buying Assistant: Women's Work and Travel Bags Compared",
+  "tl": 55,
+  "desc": "Women's work and travel bags compared: laptop totes, weekenders, carry-on and personal item bags, with sizes, weights and owner feedback.",
+  "imgs": 14,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/affiliate-disclosure/",
+  "words": 374,
+  "title": "Affiliate Disclosure - Buying Assistant",
+  "tl": 39,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/terms/",
+  "words": 582,
+  "title": "Terms and Conditions - Buying Assistant",
+  "tl": 39,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/contact-us/",
+  "words": 204,
+  "title": "Contact Us - Buying Assistant",
+  "tl": 29,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/brand-partnerships/",
+  "words": 239,
+  "title": "Brand Partnerships - Buying Assistant",
+  "tl": 37,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/cookie-policy/",
+  "words": 326,
+  "title": "Cookie Policy - Buying Assistant",
+  "tl": 32,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/how-we-compare/",
+  "words": 473,
+  "title": "How We Compare - Buying Assistant",
+  "tl": 33,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/about/",
+  "words": 250,
+  "title": "About - Buying Assistant",
+  "tl": 24,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/privacy-policy/",
+  "words": 965,
+  "title": "Privacy Policy - Buying Assistant",
+  "tl": 33,
+  "desc": "",
+  "imgs": 0,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/best/",
+  "words": 299,
+  "title": "Comparisons Archive - Buying Assistant",
+  "tl": 38,
+  "desc": "",
+  "imgs": 7,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "Organization",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/best/best-work-totes-for-women/",
+  "words": 1860,
+  "title": "Best Work Tote for Women: 5 Laptop Totes Compared (2026)",
+  "tl": 56,
+  "desc": "The best work tote for women fits your laptop and zips shut. We compared 5 premium laptop totes by fit, weight, price and return policy.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/best/work-backpacks-for-women/",
+  "words": 1647,
+  "title": "Best Work Backpack for Women: 5 Laptop Backpacks (2026)",
+  "tl": 55,
+  "desc": "Work backpack for women: we compared 5 laptop backpacks by laptop fit, weight, size and material. Top pick fits 16 inch laptops.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/best/personal-item-bags-with-trolley-sleeve/",
+  "words": 1700,
+  "title": "Best Personal Item Bag With Trolley Sleeve: 5 Picks (2026)",
+  "tl": 58,
+  "desc": "Personal item bag with trolley sleeve: we compared 5 under-seat bags by size, weight, laptop fit and return policy for flights.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/best/weekender-bags-with-shoe-compartment/",
+  "words": 1817,
+  "title": "Best Weekender Bag With Shoe Compartment: 5 Picks (2026)",
+  "tl": 56,
+  "desc": "Looking for a weekender bag with a shoe compartment? We compared 5 carry-on weekenders by size, weight, laptop fit and return policy.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/best/nylon-laptop-totes/",
+  "words": 1693,
+  "title": "Best Nylon Laptop Tote for Women: 5 Light Picks (2026)",
+  "tl": 54,
+  "desc": "Nylon laptop tote picks for women: 5 light, water resistant totes compared by laptop fit, weight, pockets and return policy.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/best/leather-weekender-bags-for-women/",
+  "words": 1641,
+  "title": "Best Leather Weekender Bag for Women: 5 Picks Compared",
+  "tl": 54,
+  "desc": "Leather weekender bag for women: we compared 5 picks by leather type, weight, laptop fit, warranty and returns, from $240.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 2,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/best/nylon-weekender-bags-for-women/",
+  "words": 2490,
+  "title": "Best Nylon Weekender Bag for Women: 5 Picks (2026)",
+  "tl": 50,
+  "desc": "Nylon weekender bag picks for women: 5 bags compared by weight, laptop fit, shoe space and returns. Prices checked Dec 14, 2026.",
+  "imgs": 5,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "Answer",
+   "BreadcrumbList",
+   "FAQPage",
+   "ItemList",
+   "Organization",
+   "Question",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 3,
+  "aff": 10
+ },
+ {
+  "url": "https://buyingasst.com/reviews/",
+  "words": 154,
+  "title": "Reviews Archive - Buying Assistant",
+  "tl": 34,
+  "desc": "",
+  "imgs": 3,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "Organization",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/reviews/dagne-dover-dakota-backpack-review/",
+  "words": 996,
+  "title": "Dagne Dover Dakota Backpack Review: Sizes, Fit, Pros, Cons",
+  "tl": 58,
+  "desc": "Dagne Dover Dakota backpack review: sizes, laptop fit, neoprene material, warranty and returns, plus what owners say after years.",
+  "imgs": 3,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 4,
+  "aff": 2
+ },
+ {
+  "url": "https://buyingasst.com/reviews/cuyana-system-tote-review/",
+  "words": 1056,
+  "title": "Cuyana System Tote Review: Is the 16-Inch Tote Worth It?",
+  "tl": 56,
+  "desc": "Cuyana System Tote review: laptop fit, weight, leather quality, warranty and returns, plus what owners say about this work tote.",
+  "imgs": 3,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 3,
+  "aff": 2
+ },
+ {
+  "url": "https://buyingasst.com/reviews/calpak-luka-duffel-review/",
+  "words": 936,
+  "title": "Calpak Luka Duffel Review: Shoe Compartment, Size, Returns",
+  "tl": 58,
+  "desc": "Calpak Luka Duffel review: size, shoe compartment, trolley sleeve, final sale policy and what owners say. See if it fits your trip.",
+  "imgs": 3,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 0,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "WebPage",
+   "WebSite"
+  ],
+  "ext": 3,
+  "aff": 2
+ },
+ {
+  "url": "https://buyingasst.com/category/flights/",
+  "words": 83,
+  "title": "Flights - Buying Assistant",
+  "tl": 26,
+  "desc": "",
+  "imgs": 2,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "Organization",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/category/sizing/",
+  "words": 49,
+  "title": "Sizing - Buying Assistant",
+  "tl": 25,
+  "desc": "",
+  "imgs": 1,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "CollectionPage",
+   "Organization",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ },
+ {
+  "url": "https://buyingasst.com/author/editorial-team/",
+  "words": 177,
+  "title": "Buying Assistant Editorial Team, Author at Buying Assistant",
+  "tl": 59,
+  "desc": "",
+  "imgs": 3,
+  "noalt": 0,
+  "nodim": 0,
+  "h1": 1,
+  "schema": [
+   "BreadcrumbList",
+   "Organization",
+   "Person",
+   "ProfilePage",
+   "WebSite"
+  ],
+  "ext": 0,
+  "aff": 0
+ }
+]
