@@ -5,30 +5,30 @@ from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.units import mm
 OUT=sys.argv[1]
-G=colors.HexColor('#1F4D3F'); SAGE=colors.HexColor('#5E8C7A'); MINT=colors.HexColor('#E7EFEA'); PEACH=colors.HexColor('#EFA47A'); GREY=colors.HexColor('#5A5A5A')
+G=colors.black; SAGE=colors.HexColor('#999999'); MINT=colors.HexColor('#F2F2F2'); PEACH=colors.black; GREY=colors.black; HEADBG=colors.HexColor('#D9D9D9')
 ss=getSampleStyleSheet()
-H1=ParagraphStyle('h1',parent=ss['Title'],fontName='Helvetica-Bold',fontSize=22,textColor=G,alignment=0,spaceAfter=4)
+H1=ParagraphStyle('h1',parent=ss['Title'],fontName='Helvetica-Bold',fontSize=22,textColor=colors.black,alignment=0,spaceAfter=4)
 SUB=ParagraphStyle('sub',parent=ss['Normal'],fontSize=10.5,textColor=GREY,spaceAfter=10)
 H2=ParagraphStyle('h2',parent=ss['Heading2'],fontName='Helvetica-Bold',fontSize=14,textColor=G,spaceBefore=12,spaceAfter=6)
-B=ParagraphStyle('b',parent=ss['Normal'],fontSize=9.5,leading=13.5)
+B=ParagraphStyle('b',parent=ss['Normal'],fontSize=9.5,leading=13.5,textColor=colors.black)
 C=ParagraphStyle('c',parent=B,fontSize=8.3,leading=10.5)
-CH=ParagraphStyle('ch',parent=C,fontName='Helvetica-Bold',textColor=colors.white)
+CH=ParagraphStyle('ch',parent=C,fontName='Helvetica-Bold',textColor=colors.black)
 def tbl(head,rows,widths):
     data=[[Paragraph(h,CH) for h in head]]+[[Paragraph(str(c),C) for c in r] for r in rows]
     t=Table(data,colWidths=[w*mm for w in widths],repeatRows=1)
-    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),G),('VALIGN',(0,0),(-1,-1),'TOP'),
-      ('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,MINT]),('GRID',(0,0),(-1,-1),0.3,colors.HexColor('#C9D6CF')),
+    t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),HEADBG),('VALIGN',(0,0),(-1,-1),'TOP'),
+      ('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,MINT]),('GRID',(0,0),(-1,-1),0.3,colors.HexColor('#999999')),
       ('LEFTPADDING',(0,0),(-1,-1),4),('RIGHTPADDING',(0,0),(-1,-1),4),('TOPPADDING',(0,0),(-1,-1),3),('BOTTOMPADDING',(0,0),(-1,-1),3)]))
     return t
 def kpis(items):
-    cells=[[Paragraph(f'<font size=18 color="#1F4D3F"><b>{n}</b></font><br/><font size=8 color="#5A5A5A">{l}</font>',ParagraphStyle('k',parent=B,alignment=1,leading=16)) for n,l in items]]
+    cells=[[Paragraph(f'<font size=18><b>{n}</b></font><br/><font size=8>{l}</font>',ParagraphStyle('k',parent=B,alignment=1,leading=16)) for n,l in items]]
     t=Table(cells,colWidths=[(180/len(items))*mm]*len(items))
     t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,-1),MINT),('BOX',(0,0),(-1,-1),0.5,SAGE),('INNERGRID',(0,0),(-1,-1),0.5,colors.white),('TOPPADDING',(0,0),(-1,-1),8),('BOTTOMPADDING',(0,0),(-1,-1),8)]))
     return t
 def footer(cv,doc):
     cv.saveState(); cv.setFont('Helvetica',7.5); cv.setFillColor(GREY)
     cv.drawString(15*mm,10*mm,'buyingasst.com  |  Weekly SEO report  |  Dec 17 to Dec 23, 2026'); cv.drawRightString(195*mm,10*mm,f'Page {doc.page}')
-    cv.setStrokeColor(PEACH); cv.setLineWidth(2); cv.line(15*mm,287*mm,195*mm,287*mm); cv.restoreState()
+    cv.setStrokeColor(PEACH); cv.setLineWidth(1); cv.line(15*mm,287*mm,195*mm,287*mm); cv.restoreState()
 s=[]
 s+=[Paragraph('Weekly SEO Report: buyingasst.com',H1),Paragraph('Reporting week: December 17 to December 23, 2026  |  Market: United States  |  Prepared by: SEO team',SUB)]
 s+=[kpis([('4','New pages published'),('6','Pages in final review'),('9','Meta descriptions fixed'),('16','Pages with new schema'),('5','Internal link fixes')]),Spacer(1,8)]
