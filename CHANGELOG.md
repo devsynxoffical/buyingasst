@@ -21,3 +21,8 @@
 - All 10 drafts reassigned to the "Buying Assistant Editorial Team" author (were under the SEO Team login).
 - Note: draft content in WordPress now has the FAQ schema block appended; repo HTML files are the pre-schema version.
 - Found: Hostinger CDN answered a bingbot request with 403 and GPTBot with 429. Needs checking in hPanel and Bing Webmaster Tools.
+
+## 2026-12-23 batch 4
+- Alt text added to 3 media files that had none (Calpak Luka images, white logo).
+- Tried to verify airline rules automatically: united.com and aa.com refuse automated access, others render rules with JavaScript or moved URLs. Airline drafts still need a manual check.
+- No social profile links found on the site, so Organization sameAs cannot be set until profiles are supplied.
