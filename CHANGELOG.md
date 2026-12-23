@@ -14,3 +14,10 @@
 - 4 evergreen guides as drafts: 17-inch-laptop-tote (317), duffle-vs-weekender-bag (318), laptop-tote-vs-backpack-for-work (319), pack-personal-item-5-days (320).
   Need a featured image each (prompts in `content/new-pages/batch2/FEATURED-IMAGE-PROMPTS.md`), then publish.
 - Access now via WordPress application password "Claude SEO" (revoke in Users > Profile).
+
+## 2026-12-23 batch 3 (live)
+- Internal links: Cuyana review linked from the work totes comparison; Calpak Luka review linked from 3 comparisons (nylon weekenders, personal item bags, shoe compartment weekenders); Luka review now links to 2 more comparisons.
+- FAQPage JSON-LD added to the 3 live guides (16-inch tote, 3-day packing list, Delta) and to all 10 drafts.
+- All 10 drafts reassigned to the "Buying Assistant Editorial Team" author (were under the SEO Team login).
+- Note: draft content in WordPress now has the FAQ schema block appended; repo HTML files are the pre-schema version.
+- Found: Hostinger CDN answered a bingbot request with 403 and GPTBot with 429. Needs checking in hPanel and Bing Webmaster Tools.
