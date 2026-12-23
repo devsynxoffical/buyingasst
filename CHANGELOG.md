@@ -26,3 +26,6 @@
 - Alt text added to 3 media files that had none (Calpak Luka images, white logo).
 - Tried to verify airline rules automatically: united.com and aa.com refuse automated access, others render rules with JavaScript or moved URLs. Airline drafts still need a manual check.
 - No social profile links found on the site, so Organization sameAs cannot be set until profiles are supplied.
+
+## 2026-12-23 batch 5 (live)
+- Published 4 guides: /17-inch-laptop-tote/, /duffle-vs-weekender-bag/, /laptop-tote-vs-backpack-for-work/, /pack-personal-item-5-days/. Verified live: title, meta description, FAQ schema, in post sitemap. Theme shows guides as text cards, so the missing featured image does not break the layout; add images later for social and Google Discover.
