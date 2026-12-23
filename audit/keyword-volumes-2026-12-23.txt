@@ -1,0 +1,40 @@
+Fetched metrics for 38 keywords. Columns: volume = monthly searches, trend = search volume for the last 3 months, oldest → newest, KD = keyword difficulty (0-100), CPC in USD, competition = paid competition (0-1); "—" = unavailable. 7 requested keywords returned no search volume, usually because it is too low to measure; research_keywords on a broader seed finds measurable variants.
+keyword | volume | trend | KD | CPC | competition | intent
+personal item size frontier | 49500 | — | 7 | 1.69 | 0.16 | navigational
+calpak luka duffel | 27100 | — | 0 | 2.68 | 1 | transactional
+united personal item size | 22200 | — | 15 | 3.23 | 0.29 | navigational
+delta personal item size | 14800 | — | 1 | 3.24 | 0.22 | informational
+personal item size allegiant | 14800 | — | 10 | 4.81 | 0.09 | navigational
+spirit personal item size | 14800 | — | 0 | 2.03 | 0.25 | navigational
+weekender bag for women | 14800 | — | 2 | 2.95 | 1 | transactional
+american airlines personal item size | 12100 | — | 14 | 4.17 | 0.23 | informational
+carry on size by airline | 12100 | — | 4 | 2.05 | 1 | informational
+southwest personal item size | 12100 | — | 9 | 3.48 | 0.16 | informational
+best work totes for women | 8100 | — | 10 | 2.59 | 1 | commercial
+dagne dover landon carryall | 8100 | — | 0 | 1.98 | 1 | informational
+personal item bag | 8100 | — | 0 | 1.91 | 1 | transactional
+laptop tote for women | 5400 | — | 0 | 2.15 | 1 | transactional
+dagne dover dakota backpack | 4400 | — | 0 | 1.42 | 0.96 | transactional
+jetblue personal item size | 4400 | — | 16 | 2.39 | 0.20 | informational
+best carry on bag for women | 2400 | — | 15 | 4.56 | 1 | commercial
+underseat bag dimensions | 2400 | — | 12 | 1.52 | 1 | informational
+alaska airlines personal item size | 1900 | — | 11 | 1.91 | 0.18 | informational
+weekender bag with shoe compartment | 1300 | — | 3 | 2.77 | 1 | transactional
+leather weekender bag women | 1000 | — | 0 | 3.66 | 1 | transactional
+work backpack for women | 1000 | — | 0 | 2.10 | 1 | transactional
+best travel tote with trolley sleeve | 390 | — | 0 | 2.14 | 1 | commercial
+3 day trip packing list | 320 | — | 14 | 0.16 | 0.90 | informational
+lo and sons og 2 | 320 | — | 0 | 1.79 | 1 | informational
+nylon weekender bag | 320 | — | 0 | 2.08 | 1 | transactional
+beis weekender bag review | 260 | — | 0 | 2.25 | 1 | informational
+calpak vs beis | 210 | — | 0 | 2.32 | 1 | commercial
+16 inch laptop tote | 170 | — | 5 | 2.26 | 1 | transactional
+nylon laptop tote | 140 | — | 0 | 1.37 | 1 | transactional
+best weekender bag with wheels | 110 | — | 16 | 2.04 | 1 | commercial
+nurse work bags for women | 110 | — | 0 | 1.92 | 1 | transactional
+personal item bag with trolley sleeve | 110 | — | 4 | 1.80 | 1 | transactional
+cuyana system tote review | 90 | — | 0 | 1.99 | 1 | informational
+teacher tote bag with laptop compartment | 90 | — | 0 | 1.11 | 0.99 | commercial
+longchamp le pliage large vs medium | 70 | — | 0 | 0.45 | 0.95 | informational
+cuyana tote dupe | 50 | — | 0 | 1.25 | 1 | transactional
+laptop tote vs backpack | — | — | — | — | — | informational
