@@ -9,3 +9,8 @@
 - 6 airline posts created as drafts in Flights, with Yoast title, meta description and focus keyword:
   personal-item-size-by-airline (313), united (316), american-airlines (311), southwest (314), spirit (315), frontier (312).
   Check the numbers in `content/new-pages/VERIFY-BEFORE-PUBLISHING.md`, replace `[DATE]`, add a featured image, then publish.
+
+## 2026-12-23 batch 2 (drafts, not published)
+- 4 evergreen guides as drafts: 17-inch-laptop-tote (317), duffle-vs-weekender-bag (318), laptop-tote-vs-backpack-for-work (319), pack-personal-item-5-days (320).
+  Need a featured image each (prompts in `content/new-pages/batch2/FEATURED-IMAGE-PROMPTS.md`), then publish.
+- Access now via WordPress application password "Claude SEO" (revoke in Users > Profile).
