@@ -82,12 +82,5 @@ s+=[tbl(['Task','Type'],[
  ['Add Yoast meta descriptions for Flights and Sizing categories','On-page'],
  ['Featured images for the 4 new guides','On-page'],
  ['First baseline: impressions, clicks and positions from Search Console','Reporting']],[140,40])]
-s+=[Paragraph('7. Needed from the site owner',H2)]
-s+=[tbl(['Item','Why'],[
- ['Google Search Console and Bing Webmaster Tools access','Real impressions, clicks and positions for next week\'s report'],
- ['Hostinger bot settings check','Bing and AI assistants must be able to crawl the site'],
- ['Social profile URLs (Pinterest and others)','Brand entity in schema, used by Google and AI assistants'],
- ['Named author (name, photo, short bio)','Trust signal for product reviews'],
- ['Change WordPress admin and FTP passwords','They were shared in a chat']],[80,100])]
 doc=SimpleDocTemplate(OUT,pagesize=A4,leftMargin=15*mm,rightMargin=15*mm,topMargin=16*mm,bottomMargin=16*mm,title='Weekly SEO Report buyingasst.com Dec 17 to 23 2026',author='SEO team')
 doc.build(s,onFirstPage=footer,onLaterPages=footer)
