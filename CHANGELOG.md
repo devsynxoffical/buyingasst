@@ -29,3 +29,14 @@
 
 ## 2026-12-23 batch 5 (live)
 - Published 4 guides: /17-inch-laptop-tote/, /duffle-vs-weekender-bag/, /laptop-tote-vs-backpack-for-work/, /pack-personal-item-5-days/. Verified live: title, meta description, FAQ schema, in post sitemap. Theme shows guides as text cards, so the missing featured image does not break the layout; add images later for social and Google Discover.
+
+## 2026-12-23 batch 6 (live)
+- Airline figures checked on official sites (United, American, Spirit, Frontier, Southwest, Allegiant pages). Southwest rewritten: no published personal item size. Allegiant chart row corrected to 8 x 14 x 18 in. Alaska row changed to "No exact size published".
+- Published 6 airline pages: hub /personal-item-size-by-airline/ plus United, American, Southwest, Spirit, Frontier. Delta guide links to all of them.
+- Search Console connected through OpenSEO (sc-domain:buyingasst.com). Snapshot in audit/SEARCH-CONSOLE-2026-12-23.md.
+
+## 2026-12-24 batch 7 (live)
+- Published /jetblue-personal-item-size/ (post 362), /allegiant-personal-item-size/ (363), /carry-on-size-by-airline/ (364). Rules checked on jetblue.com, allegiantair.com, delta.com, alaskaair.com and the other airline pages on Dec 24, 2026.
+- Personal item hub now lists JetBlue and Allegiant as full rows, with Alaska as an extra row; all airline pages link to the carry-on chart.
+- Carry-on chart links to the weekender comparisons and the duffle vs weekender guide.
+- Delta guide link block updated with JetBlue, Allegiant and the carry-on chart.
