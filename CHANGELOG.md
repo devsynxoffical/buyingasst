@@ -46,3 +46,11 @@
 - Published 6 guides: /underseat-bag-dimensions/ (369), /how-to-measure-carry-on-bag/ (370), /weekender-bag-size/ (371), /nylon-vs-leather-tote/ (372), /work-bag-essentials/ (373), /personal-item-bag-vs-backpack/ (374). Each has an SEO title, meta description, focus keyword and FAQ schema. Generator: content/new-pages/batch3/.
 - Comparison 191 (personal item bags): new section "Is the Calpak Luka Duffel a personal item?" with an airline fit table. The page already shows for Calpak searches at positions 3 to 6. The Delta-only link is replaced by the airline chart and underseat guide.
 - Related guide links appended to comparisons 282, 185, 151, 131, 251, 238 and review 123. Backups in scratchpad ba/backup_batch8_links.json.
+
+## 2026-12-24 batch 9 (live)
+- Money pages published as posts (the theme's comparison product tables use post meta the REST API does not expose, so these are built in block content with their own tables and /go/ links):
+  - /best-carry-on-weekender-bags/ (383): 7 picks, fit matrix against 4 groups of airline carry-on limits.
+  - /best-travel-totes-with-trolley-sleeve/ (384): 6 picks.
+- Product prices and specs reused from the site's own comparisons (brand sites, Nov 30 and Dec 14, 2026): content/new-pages/money/product-specs-from-site.json. All 13 /go/ links checked (302 to brand).
+- FAQPage and ItemList schema on both. Links added from comparisons 282, 185, 151, 191, 131, 251 and posts 364, 371, 374.
+- Next: move these into the /best/ comparison template once product meta can be set in wp-admin.
