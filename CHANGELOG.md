@@ -40,3 +40,9 @@
 - Personal item hub now lists JetBlue and Allegiant as full rows, with Alaska as an extra row; all airline pages link to the carry-on chart.
 - Carry-on chart links to the weekender comparisons and the duffle vs weekender guide.
 - Delta guide link block updated with JetBlue, Allegiant and the carry-on chart.
+
+## 2026-12-24 batch 8 (live)
+- Published /alaska-airlines-personal-item-size/ (368). Alaska now a full row in the personal item chart and linked from the carry-on chart.
+- Published 6 guides: /underseat-bag-dimensions/ (369), /how-to-measure-carry-on-bag/ (370), /weekender-bag-size/ (371), /nylon-vs-leather-tote/ (372), /work-bag-essentials/ (373), /personal-item-bag-vs-backpack/ (374). Each has an SEO title, meta description, focus keyword and FAQ schema. Generator: content/new-pages/batch3/.
+- Comparison 191 (personal item bags): new section "Is the Calpak Luka Duffel a personal item?" with an airline fit table. The page already shows for Calpak searches at positions 3 to 6. The Delta-only link is replaced by the airline chart and underseat guide.
+- Related guide links appended to comparisons 282, 185, 151, 131, 251, 238 and review 123. Backups in scratchpad ba/backup_batch8_links.json.

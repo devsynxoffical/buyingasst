@@ -53,9 +53,14 @@ AL=[
   rules=["Every passenger can bring 1 free personal item, such as a purse, briefcase, laptop or camera case.","The personal item must be placed under the seat in front of you.","The size includes wheels, pockets, handles and decorations.","A carry-on bag costs extra. An oversized personal item may be treated as a carry-on, and airport bag fees apply."],
   note="On Allegiant the personal item is the only free bag, so a bag that fits 8 x 14 x 18 inches saves you the carry-on fee.",
   kw="allegiant personal item size"),
+ dict(key="alaska-airlines",name="Alaska Airlines",full="Alaska Airlines",pi=None,pi_txt="no exact size published",co="22 x 14 x 9 inches (or 45 linear inches)",
+  url="https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage",
+  rules=["You can bring 1 carry-on bag plus 1 personal item, such as a purse, briefcase or laptop bag.","At least one of the two should go under the seat in front of you.","The carry-on bag must be no bigger than 22 x 14 x 9 inches, or 45 linear inches, including wheels and handle. It is free.","You need to be able to lift your own bag into the overhead bin."],
+  note="Alaska does not list exact dimensions for a personal item: it only has to be small and fit under the seat in front of you.",
+  kw="alaska airlines personal item size"),
 ]
 DELTA=dict(name="Delta",pi_txt="No exact size published",co="22 x 14 x 9 inches")
-EXTRA=[("Alaska Airlines","No exact size published","22 x 14 x 9 inches")]
+EXTRA=[]
 def page(a):
     n=a['name']; c=''
     c+=P(f'Rules checked on the {a["full"]} website on December 23, 2026. Airline rules can change, so always check {n}\'s site before you fly.')
@@ -86,7 +91,7 @@ def page(a):
     return meta,c
 def hub():
     c=P('Rules checked on each airline\'s website on December 23, 2026. Airline rules can change, so always check before you fly.')+DISC
-    c+=P('The short answer: most big US airlines allow a personal item of about 18 x 14 x 8 inches, but United is much smaller at 9 x 10 x 17 inches, and Delta and Southwest give no exact size. A bag that is 16 x 12 x 8 inches or smaller fits the published limits on most airlines in this chart except United.')
+    c+=P('The short answer: most big US airlines allow a personal item of about 18 x 14 x 8 inches, but United is much smaller at 9 x 10 x 17 inches, and Delta, Southwest and Alaska give no exact size. A bag that is 16 x 12 x 8 inches or smaller fits the published limits on most airlines in this chart except United.')
     c+=H2('Personal item size by airline (US)')
     rows=[[A(f'/{a["key"]}-personal-item-size/',a['name']),a['pi_txt'][0].upper()+a['pi_txt'][1:],a['co']] for a in AL]
     rows.insert(2,[A('/delta-personal-item-size/','Delta'),DELTA['pi_txt'],DELTA['co']])
@@ -120,7 +125,7 @@ CARRY=[
  ("Delta","/delta-personal-item-size/","22 x 14 x 9 inches (56 x 35 x 23 cm)","Yes, free","Also max 45 linear inches. Includes handles and wheels.","https://www.delta.com/us/en/baggage/carry-on-baggage"),
  ("Southwest","/southwest-personal-item-size/","24 x 16 x 10 inches","Yes","Wheels, handles and attachments count.","https://support.southwest.com/helpcenter/article/carryon-baggage-policy"),
  ("JetBlue","/jetblue-personal-item-size/","22 x 14 x 9 inches (56 x 36 x 23 cm)","Yes, on all fares","No weight limit if you can lift it.","https://www.jetblue.com/help/carry-on-bags"),
- ("Alaska Airlines",None,"22 x 14 x 9 inches","Yes, free","Max 45 linear inches, including wheels and handle.","https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage"),
+ ("Alaska Airlines","/alaska-airlines-personal-item-size/","22 x 14 x 9 inches","Yes, free","Max 45 linear inches, including wheels and handle.","https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage"),
  ("Spirit","/spirit-personal-item-size/","22 x 18 x 10 inches (56 x 46 x 25 cm)","No, paid extra","Includes handles and wheels.","https://customersupport.spirit.com/en-us/category/article/KA-01535"),
  ("Frontier","/frontier-personal-item-size/","24 x 16 x 10 inches","No, unless your bundle includes it","Max 35 lb.","https://faq.flyfrontier.com/help/bags-seats-general-info-what-are-the-sizes-and-weight-limits-for-bags"),
  ("Allegiant","/allegiant-personal-item-size/","10 x 16 x 22 inches (25 x 40 x 55 cm)","No, paid extra","Includes wheels, pockets and handles.","https://www.allegiantair.com/baggage-1"),
