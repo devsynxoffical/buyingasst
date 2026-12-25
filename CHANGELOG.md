@@ -69,3 +69,9 @@
   - Work totes (131), nylon laptop totes (251): laptop fit charts (13 to 16 in) with weights.
   - Delta guide (202): new section "Is a backpack a personal item on Delta?" with a bag size table; Yoast title and description rewritten.
 - Yoast title and description for cw_comparison posts are not writable through the REST API; change them in wp-admin if needed.
+
+## 2026-12-25 batch 12 (in progress): real photos
+- Owner rule: every post and page gets a featured image plus captioned in-content images, real free-licensed photos only (no illustrations, no brand product photos).
+- Source: Wikimedia Commons, credited in each caption with author, link and license (content/images/_place_photos.py).
+- Done: /carry-on-size-by-airline/ (364) and /how-to-measure-carry-on-bag/ (370), featured photo plus one in-content photo each.
+- Blocked: Wikimedia, Openverse and Unsplash rate-limit or block this cloud connection, so the other 22 posts are still waiting for photos.
