@@ -75,3 +75,11 @@
 - Source: Wikimedia Commons, credited in each caption with author, link and license (content/images/_place_photos.py).
 - Done: /carry-on-size-by-airline/ (364) and /how-to-measure-carry-on-bag/ (370), featured photo plus one in-content photo each.
 - Blocked: Wikimedia, Openverse and Unsplash rate-limit or block this cloud connection, so the other 22 posts are still waiting for photos.
+
+## 2026-12-25 batch 13: high-volume, low-difficulty keywords
+Keyword data from OpenSEO (US monthly volume, difficulty). Prices checked on brand stores Dec 25, 2026.
+- New: /frontier-carry-on-size/ (22,200/mo, KD 14), /spirit-carry-on-size/ (8,100/mo, KD 0), each with a 12 bag fit table, real photos, FAQ schema.
+- New: /away-everywhere-bag/ (2,900/mo), /beis-mini-weekender/ (4,400/mo), /monos-metro-backpack/ (1,600/mo): specs, airline fit table for 9 airlines, pros and cons, FAQ schema.
+- Calpak Luka Duffel review: added an airline fit table (calpak luka duffel, 27,100/mo, KD 0; the site already gets Calpak impressions).
+- Internal links to the new pages from the Spirit, Frontier and carry-on hub pages and from 3 comparisons.
+- Not done: IndexNow, because the key file is not on the site.
