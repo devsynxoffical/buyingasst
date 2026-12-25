@@ -61,3 +61,11 @@
 - /best-work-bags-under-200/ (395): 4 picks from existing product data, /go/ links checked.
 - Links added from comparisons 191, 131, 251, 238 and posts 369, 373, 374.
 - Allowed brand hosts in the environment: beistravel.com, www.calpaktravel.com, www.travelpro.com, www.samsonite.com, monos.com, www.awaytravel.com.
+
+## 2026-12-25 batch 11 (live): upgrades to low-ranking pages
+- Search Console (Nov 20 to Dec 25): no page lost rankings. All checked pages are "Crawled - currently not indexed" (last crawl Dec 14 to 15). Low positions: Delta guide 42 to 81, "nylon laptop tote" 57, "nylon weekender bags" 67. Personal item comparison holds positions 2 to 5 for Calpak searches.
+- Added data sections built from brand specs (content/upgrades/_upgrade_pages_batch11.py):
+  - Work backpacks (238), nylon weekenders (282), shoe compartment weekenders (151), leather weekenders (185): airline fit tables.
+  - Work totes (131), nylon laptop totes (251): laptop fit charts (13 to 16 in) with weights.
+  - Delta guide (202): new section "Is a backpack a personal item on Delta?" with a bag size table; Yoast title and description rewritten.
+- Yoast title and description for cw_comparison posts are not writable through the REST API; change them in wp-admin if needed.
