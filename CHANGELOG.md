@@ -54,3 +54,10 @@
 - Product prices and specs reused from the site's own comparisons (brand sites, Nov 30 and Dec 14, 2026): content/new-pages/money/product-specs-from-site.json. All 13 /go/ links checked (302 to brand).
 - FAQPage and ItemList schema on both. Links added from comparisons 282, 185, 151, 191, 131, 251 and posts 364, 371, 374.
 - Next: move these into the /best/ comparison template once product meta can be set in wp-admin.
+
+## 2026-12-25 batch 10 (live)
+- /best-underseat-luggage-with-wheels/ (394): 5 picks (Travelpro Maxlite 5, Samsonite Theorym Underseater, Calpak Ambeur Mini, Hue Mini, Luka Mini). Specs and prices checked on calpaktravel.com, travelpro.com and shop.samsonite.com on Dec 25, 2026. Finding: none fits the 18 x 14 x 8 in personal item limit on paper (8.5 to 9 in deep).
+  - These 5 products are not in the WordPress product list, so they link straight to the brand pages with no affiliate tracking. Add them as cw_product with affiliate URLs in wp-admin, then swap the links to /go/.
+- /best-work-bags-under-200/ (395): 4 picks from existing product data, /go/ links checked.
+- Links added from comparisons 191, 131, 251, 238 and posts 369, 373, 374.
+- Allowed brand hosts in the environment: beistravel.com, www.calpaktravel.com, www.travelpro.com, www.samsonite.com, monos.com, www.awaytravel.com.
