@@ -83,3 +83,9 @@ Keyword data from OpenSEO (US monthly volume, difficulty). Prices checked on bra
 - Calpak Luka Duffel review: added an airline fit table (calpak luka duffel, 27,100/mo, KD 0; the site already gets Calpak impressions).
 - Internal links to the new pages from the Spirit, Frontier and carry-on hub pages and from 3 comparisons.
 - Not done: IndexNow, because the key file is not on the site.
+
+## 2026-12-26 batch 14
+- New: /united-carry-on-size/ and /american-airlines-carry-on-size/, with a 12 bag fit table, real photos and FAQ schema. United's 17 x 10 x 9 personal item limit: none of the 12 bags fit on paper (the Away Everywhere Bag is 0.2 in over).
+- New: /mz-wallace-metro-tote/, which compares the Large Deluxe, Medium Deluxe and Large Metro Travel Tote (mz wallace metro tote, 1,900/mo, KD 0).
+- Dagne Dover Dakota review: added an airline fit table (dagne dover dakota backpack, 4,400/mo, KD 0).
+- Internal links from the United and American personal item pages, the carry-on hub and 2 tote comparisons.
