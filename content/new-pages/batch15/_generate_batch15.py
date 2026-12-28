@@ -1,0 +1,48 @@
+# Batch 15: Béis Weekender, Béis Travel Backpack, Béis Commuter Tote, Longchamp Le Pliage travel bag.
+# Keyword data: OpenSEO Dec 28, 2026. Béis prices checked on beistravel.com Dec 28, 2026. Airline limits checked Dec 23, 2026.
+import json,os,sys
+OUT=sys.argv[1]
+src=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','batch13','_generate_batch13.py')).read()
+exec(src[src.find('P=lambda'):src.find('def carry(')])
+pages=[]
+def product(slug,name,short,store,date,specs,dims,go,src_link,src_name,pros,cons,alts,kw,faq,cat=10,title=None):
+    c=P(f'Price checked on {store} on {date}, and specs from the brand. This is a research based guide: we have not tested this bag in person yet.')+DISC+P('The short answer: '+short)
+    c+=H2(f'{name} specs')+T(['Spec','Brand figure'],[[k,v] for k,v in specs])+P(GO(go,slug,f'Check the {name} price'))
+    if dims: c+=H2(f'Does the {name} fit as a personal item or carry-on?')+P(f'At {dims[1]}, here is how the {name} compares with each US airline\'s published limits, checked December 23, 2026.')+airfit(dims[0])
+    c+=H2('What we like')+UL(pros)+H2('Watch out for')+UL(cons)+H2('Alternatives to consider')+UL(alts)+P(f'We compare the {name} with similar bags in {A(src_link,src_name)}. See every guide on the {A("/all-guides/","all guides page")}.')
+    c+=FAQ(faq)
+    t=title or f'{name}: Size, Specs and Airline Fit (2026)'
+    pages.append((dict(slug=slug,title_h1=t,seo_title=t[:60],meta_description=f"{name} size, weight, laptop fit and price"+(", plus whether it fits each US airline's personal item and carry-on limits." if dims else ", pockets, pros and cons, and the best alternatives."),focus_keyword=kw,category=cat),c))
+D='December 28, 2026'
+product('beis-weekender','Béis Weekender','the Béis Weekender ($118) is a 42 liter soft weekender with a bottom shoe compartment, a padded pocket for up to a 16 inch laptop and a trolley pass-through. At 17.91 x 15.75 x 9.84 inches it is a carry-on, not a personal item, on most US airlines on paper.',
+ 'beistravel.com',D,[('Price','$118'),('Size','17.91 x 15.75 x 9.84 in'),('Capacity','42 L'),('Weight','3.6 lb'),('Laptop','Up to 16 in, padded pocket'),('Pockets','Bottom shoe compartment, laptop pocket, key leash, trolley pass-through')],
+ ((17.91,15.75,9.84),'17.91 x 15.75 x 9.84 inches'),'beis-the-weekender','/best/weekender-bags-with-shoe-compartment/','our weekender bags with a shoe compartment comparison',
+ ['Separate bottom compartment for shoes.','Fits a laptop up to 16 inches.','42 liters for 2 to 4 night trips.','Low price for its size.'],
+ ['3.6 lb empty, heavier than nylon duffels like the Calpak Luka (2 lb).','15.75 inches wide: over the 14 inch side of the 22 x 14 x 9 carry-on limits of United, American, Delta and Alaska on paper. Soft sides may still squeeze into the sizer when not overpacked.'],
+ [A('/beis-mini-weekender/','Béis Mini Weekender')+' ($108): 32 L, smaller.',A('/reviews/calpak-luka-duffel-review/','Calpak Luka Duffel')+' ($138): fits the 18 x 14 x 8 personal item limits.','Away The Weekender ($248): 38 L with a 16 inch laptop pocket.'],
+ 'beis weekender',[('How big is the Béis Weekender?','17.91 x 15.75 x 9.84 inches and 42 liters, according to Béis.'),('Is the Béis Weekender a carry-on?','Yes on Spirit, Frontier, Allegiant and Southwest limits on paper. It is 15.75 inches wide, so it is over the 14 inch side of the 22 x 14 x 9 inch limits used by United, American, Delta and Alaska.'),('Béis Weekender vs Mini Weekender: which is better?','Pick the Weekender (42 L, $118) for 3 to 4 nights. Pick the Mini Weekender (32 L, $108) for 1 to 2 nights and a smaller under-seat footprint.')],
+ title='Béis Weekender Review: Size, Specs and Carry-On Fit (2026)')
+product('beis-travel-backpack','Béis Travel Backpack','the Béis Travel Backpack ($118) is a 28 liter backpack with a padded compartment for up to a 16 inch laptop. At 18.11 x 13.39 x 7.09 inches it is just over the 18 inch side of the strict 18 x 14 x 8 personal item limits on paper, but well within every carry-on limit.',
+ 'beistravel.com',D,[('Price','$118'),('Size','13.39 x 18.11 x 7.09 in'),('Capacity','28 L'),('Weight','2.56 lb'),('Laptop','Up to 16 in, padded compartment'),('Material','Recycled and virgin polyester')],
+ ((18.11,13.39,7.09),'18.11 x 13.39 x 7.09 inches'),'beis-the-travel-backpack','/best/work-backpacks-for-women/','our work backpacks for women comparison',
+ ['Fits a laptop up to 16 inches.','28 liters: enough for an overnight trip.','Light at 2.56 lb.'],['18.11 inches tall: 0.11 inches over the 18 inch side of the Spirit, Frontier, American and Allegiant personal item limits on paper.','Not a slim office bag: see the Monos Metro Backpack for that.'],
+ [A('/monos-metro-backpack/','Monos Metro Backpack')+' ($182.75 on sale): slimmer, 15 inch laptop.',A('/reviews/dagne-dover-dakota-backpack-review/','Dagne Dover Dakota Backpack')+' ($175): neoprene, up to 16 inch laptops.'],
+ 'beis travel backpack',[('How big is the Béis Travel Backpack?','13.39 x 18.11 x 7.09 inches and 28 liters, according to Béis.'),('Is the Béis Travel Backpack a personal item?','It is 0.11 inches over the 18 inch side of the 18 x 14 x 8 inch limits on paper. A soft backpack usually compresses that much, but measure yours packed. It fits all US carry-on limits.'),('What laptop fits the Béis Travel Backpack?','Béis says up to 16 inches in the padded compartment.')],
+ title='Béis Travel Backpack: Size, Laptop Fit and Airline Fit (2026)')
+product('beis-commuter-tote','Béis Commuter Tote','the Béis Commuter Tote ($138) is a 2 lb nylon work tote with a padded 13 inch laptop pocket, a hidden phone pocket, a bottle pocket and a trolley pass-through. It is a good value work bag if your laptop is 13 inches; for 15 inches look at the MZ Wallace Large Metro Tote Deluxe.',
+ 'beistravel.com',D,[('Price','$138'),('Laptop','13 in, padded pocket'),('Weight','2 lb'),('Material','Nylon body, PU trim, polyester lining'),('Pockets','Zip pocket, elastic and slit pockets, hidden phone pocket, bottle pocket, key leash, trolley pass-through')],
+ None,'beis-the-commuter-tote','/best/nylon-laptop-totes/','our nylon laptop totes comparison',
+ ['Light at 2 lb.','Trolley pass-through for travel days.','Lots of small pockets, including a hidden phone pocket.'],['Padded pocket fits a 13 inch laptop only.','Béis does not list exact dimensions.'],
+ [A('/mz-wallace-metro-tote/','MZ Wallace Metro Tote')+': the Large Deluxe takes a 15 inch laptop.','Béis The Work Tote ($148): Béis\'s other work tote.',A('/best-work-bags-under-200/','Work bags under $200')+'.'],
+ 'beis commuter tote',[('What laptop fits the Béis Commuter Tote?','Béis lists a padded pocket for a 13 inch laptop.'),('How much does the Béis Commuter Tote weigh?','2 lb, according to Béis.'),('Does the Béis Commuter Tote fit on a suitcase?','Yes. It has a trolley pass-through that slides over a suitcase handle.')],
+ title='Béis Commuter Tote: Laptop Fit, Weight and Pockets (2026)')
+product('longchamp-le-pliage-travel-bag','Longchamp Le Pliage Travel Bag','the Longchamp Le Pliage Original L Travel Bag ($210 in our December comparison) is a foldable 30 liter nylon travel bag. At 17.7 x 13.8 x 9.1 inches it fits the Spirit, Frontier, Allegiant and Southwest carry-on limits on paper, and is 0.1 inches over the 9 inch depth of the 22 x 14 x 9 limits used by United, American, Delta and Alaska when packed full. Soft nylon squashes easily, so packed normally it fits the sizer.',
+ 'our nylon weekender comparison (price from December 2026; check the current price)','December 2026',
+ [('Price','$210 (December 2026)'),('Size (L)','17.7 x 13.8 x 9.1 in'),('Capacity','30 L'),('Laptop','No laptop sleeve'),('Pockets','2 interior flat pockets'),('Feature','Folds flat into a small square')],
+ ((17.7,13.8,9.1),'17.7 x 13.8 x 9.1 inches'),'longchamp-le-pliage-original-l-travel-bag','/best/nylon-weekender-bags-for-women/','our nylon weekender bags for women comparison',
+ ['Folds flat, so it works as a spare bag for shopping on the way home.','Light, simple nylon with leather trim.','Soft nylon that squashes into airline sizers.'],['No laptop sleeve and only 2 interior pockets.','No shoe compartment: see the '+A('/best/weekender-bags-with-shoe-compartment/','shoe compartment weekenders')+'.','9.1 inches deep: over the 8 inch side of strict personal item limits when packed full.'],
+ [A('/away-everywhere-bag/','Away Everywhere Bag')+': a true personal item with a 16 inch laptop pocket.',A('/beis-mini-weekender/','Béis Mini Weekender')+' ($108): shoe compartment and laptop pocket.','Quince Voyage Nylon Weekender ($128): shoe compartment, lower price.'],
+ 'longchamp le pliage travel bag',[('Is the Longchamp Le Pliage travel bag a carry-on?','Yes. The L size is 17.7 x 13.8 x 9.1 inches: within the Spirit, Frontier, Allegiant and Southwest limits on paper, and 0.1 inches over the 9 inch depth of the 22 x 14 x 9 limits when packed full. Soft nylon squashes, so it normally fits.'),('Can the Longchamp Le Pliage travel bag be a personal item?','On airlines with an 18 x 14 x 8 inch limit, it is 1.1 inches over the depth when full. Packed light it squashes thinner, but measure it first. Delta, Southwest and Alaska set no exact personal item size.'),('Does the Longchamp Le Pliage travel bag have a laptop sleeve?','No. It has 2 flat interior pockets.')],
+ title='Longchamp Le Pliage Travel Bag: Size, Carry-On Fit and Review (2026)')
+for m,c in pages:
+    open(os.path.join(OUT,m['slug']+'.html'),'w').write(c); json.dump(m,open(os.path.join(OUT,m['slug']+'.json'),'w'),indent=1,ensure_ascii=False); print(m['slug'],len(m['seo_title']),len(m['meta_description']))

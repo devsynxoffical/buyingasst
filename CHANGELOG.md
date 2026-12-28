@@ -89,3 +89,11 @@ Keyword data from OpenSEO (US monthly volume, difficulty). Prices checked on bra
 - New: /mz-wallace-metro-tote/, which compares the Large Deluxe, Medium Deluxe and Large Metro Travel Tote (mz wallace metro tote, 1,900/mo, KD 0).
 - Dagne Dover Dakota review: added an airline fit table (dagne dover dakota backpack, 4,400/mo, KD 0).
 - Internal links from the United and American personal item pages, the carry-on hub and 2 tote comparisons.
+
+## 2026-12-28 batch 15: indexing discovery fix and new brand pages
+- Found that 35 of 45 content pages had no link from the homepage or /guides/ (both list only recent items), so Google could only find them through the sitemap. Most were "URL is unknown to Google".
+- New /all-guides/ hub that links every guide, comparison and review (content/fixes/_all_guides_hub.py, rerun after each batch).
+- Footer "Explore" menu on every page now links Carry-On Size Chart, Personal Item Size Chart and All Guides.
+- New pages, using OpenSEO keyword data from Dec 28: /beis-weekender/ (4,400/mo, KD 11), /beis-travel-backpack/ (2,400, KD 9), /beis-commuter-tote/ (1,900, KD 0), /longchamp-le-pliage-travel-bag/ (longchamp le pliage 49,500 KD 4; longchamp travel bag 4,400 KD 8).
+- Corrected before publishing: the Longchamp L (9.1 in deep) is 0.1 in over 22 x 14 x 9 limits on paper, not within every carry-on limit.
+- Featured photos added to the bag pages (a generic CC0 packing photo until product photos are available).
