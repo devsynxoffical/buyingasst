@@ -97,3 +97,17 @@ Keyword data from OpenSEO (US monthly volume, difficulty). Prices checked on bra
 - New pages, using OpenSEO keyword data from Dec 28: /beis-weekender/ (4,400/mo, KD 11), /beis-travel-backpack/ (2,400, KD 9), /beis-commuter-tote/ (1,900, KD 0), /longchamp-le-pliage-travel-bag/ (longchamp le pliage 49,500 KD 4; longchamp travel bag 4,400 KD 8).
 - Corrected before publishing: the Longchamp L (9.1 in deep) is 0.1 in over 22 x 14 x 9 limits on paper, not within every carry-on limit.
 - Featured photos added to the bag pages (a generic CC0 packing photo until product photos are available).
+
+## 2026-12-29 batch 16: high-volume keywords into ranking pages
+Keyword data: OpenSEO, US, Dec 28, 2026.
+- 7 comparison pages got new keyword-led H1s, a keyword intro with internal links, and new FAQ questions (the theme adds them to the FAQ schema):
+  - nylon weekender: weekender bag 40,500, travel bag 49,500, weekender bags for women 14,800, overnight bag
+  - work totes: work tote bag 22,200, work totes for women 14,800, best work tote 3,600
+  - nylon laptop totes: laptop bag for women 14,800 (KD 0), computer bags 8,100, nylon tote bag 4,400
+  - personal item bags: personal item bag 8,100 (KD 0), underseat luggage 5,400
+  - work backpacks: laptop backpack women, travel backpack women 22,200
+  - leather weekender: leather weekender bag 4,400
+  - shoe compartment weekender: gym bag use
+- The Yoast <title> of cw_comparison pages cannot be changed through REST. Suggested titles are in the _keyword_upgrade_batch16.py 'title' fields, to paste in wp-admin.
+- New: /best-gym-bags-for-women/ (gym bag women 22,200, KD 0) and /best-overnight-bags-for-women/ (overnight bag women 2,400 KD 0, overnight bag 9,900 KD 7), each with ItemList and FAQ schema.
+- Corrected before publishing: the Béis bags and Quince Voyage are over the 14 in side of 22 x 14 x 9 carry-on limits on paper.
