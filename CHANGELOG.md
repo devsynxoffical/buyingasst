@@ -111,3 +111,8 @@ Keyword data: OpenSEO, US, Dec 28, 2026.
 - The Yoast <title> of cw_comparison pages cannot be changed through REST. Suggested titles are in the _keyword_upgrade_batch16.py 'title' fields, to paste in wp-admin.
 - New: /best-gym-bags-for-women/ (gym bag women 22,200, KD 0) and /best-overnight-bags-for-women/ (overnight bag women 2,400 KD 0, overnight bag 9,900 KD 7), each with ItemList and FAQ schema.
 - Corrected before publishing: the Béis bags and Quince Voyage are over the 14 in side of 22 x 14 x 9 carry-on limits on paper.
+
+## 2027-01-01 sitemap
+- Checked the Yoast XML sitemaps: 6 sub-sitemaps (posts 42, pages 10, comparisons 8, reviews 4, categories 2, authors 2). All 68 URLs return 200, are indexable and have a self-referencing canonical. robots.txt points to sitemap_index.xml.
+- New HTML sitemap /sitemap/ (page 486): 61 pages in 9 topic sections, each link with its meta description, a section index, main section links and links to every XML sitemap. It is linked in the footer Legal menu (item 487). Generator: content/fixes/_html_sitemap.py, rerun after each batch.
+- The WordPress application password had stopped working (401) and was replaced in the environment.
