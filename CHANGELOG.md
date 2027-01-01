@@ -1,5 +1,13 @@
 # Changes made on buyingasst.com
 
+## 2027-01-01 internal links, priority 1
+- Added 12 contextual links from research/internal-linking-strategy-2027-01-01.md (rows 9 to 20), each inside the section where the reader needs it:
+  - To /best-underseat-luggage-with-wheels/ from the 5-day personal item guide, both size charts, and the Frontier and Spirit personal item pages. The airline page links say plainly that none of the wheeled bags fits 18 x 14 x 8 on paper, so they do not oversell.
+  - To /best-work-bags-under-200/ from the 16 and 17 inch laptop tote guides.
+  - Also: tote vs backpack to travel totes, overnight bags to shoe compartment weekenders, carry-on weekenders to overnight bags, Calpak review to gym bags, personal item vs backpack to the Béis Travel Backpack.
+- List items were added as wp:list-item blocks, so the block editor stays valid. Script: content/fixes/p1-links-2027-01-01/_apply_p1_links.py
+- Not done: rows 1 to 8 (homepage "Popular guides" block). The homepage is built by the carrywise theme template; page 31 has no content, so it cannot be changed through the REST API. It needs a theme or Customizer change.
+
 ## 2026-12-23 (live)
 - Yoast meta descriptions added to 9 pages: about, contact-us, brand-partnerships, how-we-compare, guides, affiliate-disclosure, terms, privacy-policy, cookie-policy (text in `content/fixes/meta-descriptions.csv`).
 - Product + editorial Review JSON-LD (pros and cons, no star rating) appended as a Custom HTML block to the 3 reviews: Cuyana System Tote, Calpak Luka Duffel, Dagne Dover Dakota.
